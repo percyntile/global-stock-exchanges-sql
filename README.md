@@ -1,4 +1,4 @@
-# Global Stock Exchanges & Dividend Withholding Tax Analysis (SQL Server)
+# Global Stock Exchanges & Dividend Withholding Tax Analysis (S&P Global)
 
 An exploratory data audit and cross-table reference analysis of global equity exchanges, ISO currency mappings, and dividend withholding tax rates using S&P Global DUNL reference datasets in **Microsoft SQL Server (T-SQL)**.
 
