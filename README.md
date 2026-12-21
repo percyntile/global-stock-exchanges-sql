@@ -2,6 +2,8 @@
 
 An exploratory data audit and cross-table reference analysis of global equity exchanges, ISO currency mappings, and dividend withholding tax rates using S&P Global reference datasets from their Data Unlocked (DUNL) portal in **Microsoft SQL Server**.
 
+You can view the corresponding Tableau dashboard at: https://public.tableau.com/shared/5QTZG8Q3H?:display_count=n&:origin=viz_share_link
+
 Instead of assuming clean 1-to-1 joins, this project focuses on validating table grain, resolving cross-table string mismatches, and preventing row fan-out across one-to-many financial reference tables.
 
 ---
