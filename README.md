@@ -19,6 +19,7 @@ Instead of assuming clean 1-to-1 joins, this project focuses on validating table
 
 1. The raw files (`global_equity_close_price.csv`, `currency.csv`, and `withholding_tax_rates.csv`) are omitted from the repository.
 2. They were loaded into SQL Server (`GlobalStockExchanges`) from the S&P Global Data Unlocked portal.
+3. The datasets were obtained on December 5, 2026. S&P Global may have updated the datasets in Data Unlocked since then.
 
 ---
 
